@@ -1,4 +1,4 @@
 interface:
   display_name: "Loop Code Review"
-  short_description: "Iterative independent review-and-fix loop"
-  default_prompt: "Use $loop-code-review to run the iterative independent review workflow on only this task's active changes."
+  short_description: "Blocking review with numeric progress scoring"
+  default_prompt: "Use $loop-code-review to review active git changes for P0/P1 and evidence-backed Blocking P2 defects, returning a numeric progress score on each full-review pass until validation passes with no blocking findings."
